@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registre d'Alertes - Nit Segura BCN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenidor">
+        <h1>Nit Segura BCN</h1>
+        <p class="subtitol">Dona't d'alta per rebre avisos d'incidències i horaris del transport nocturn.</p>
+
+        <form id="formulariRegistre" novalidate>
+            <!-- 1. Nom i cognoms -->
+            <div class="camp-grup">
+                <label for="nom">Nom i cognoms *</label>
+                <input type="text" id="nom" name="nom" placeholder="Ex: Marta Puig" required>
+                <small class="ajuda">Exemple de format: Marta Puig (es posarà la primera lletra en majúscula).</small>
+                <span class="missatge-error" id="error-nom"></span>
+            </div>
+
+            <!-- 2. Rang d'edats -->
+            <div class="camp-grup">
+                <label for="edat">Rang d'edats *</label>
+                <select id="edat" name="edat" required>
+                    <option value="">Selecciona una opció</option>
+                    <option value="0-17">0-17</option>
+                    <option value="18-25">18-25</option>
+                    <option value="26-40">26-40</option>
+                    <option value="41-55">41-55</option>
+                    <option value="56-65">56-65</option>
+                    <option value="Més de 65">Més de 65</option>
+                </select>
+                <small class="ajuda">Exemple: selecciona el teu tram d'edat (p. ex., 18-25).</small>
+                <span class="missatge-error" id="error-edat"></span>
+            </div>
+
+            <!-- 3. Codi postal -->
+            <div class="camp-grup">
+                <label for="cp">Codi postal *</label>
+                <input type="text" id="cp" name="cp" maxlength="5" placeholder="Ex: 08001" required>
+                <small class="ajuda">Exemple: 08001 (ha de tenir exactament 5 dígits).</small>
+                <span class="missatge-error" id="error-cp"></span>
+            </div>
+
+            <!-- 4. Correu electrònic -->
+            <div class="camp-grup">
+                <label for="correu">Correu electrònic *</label>
+                <input type="email" id="correu" name="correu" placeholder="Ex: usuari@nitbcn.cat" required>
+                <small class="ajuda">Exemple: marta.puig@exemple.cat</small>
+                <span class="missatge-error" id="error-correu"></span>
+            </div>
+
+            <!-- 5. Contrasenya -->
+            <div class="camp-grup">
+                <label for="contrasenya">Contrasenya *</label>
+                <div class="input-contrasenya">
+                    <input type="password" id="contrasenya" name="contrasenya" placeholder="Ex: NitBcn26!" required>
+                    <button type="button" class="btn-ull" id="toggle-pass1">Mostrar</button>
+                </div>
+                <small class="ajuda">Mínim 8 caràcters, 1 majúscula, 1 minúscula, 2 dígits i 1 signe (!, @, #, $, %, & o ?). <strong>Exemple: NitBcn26!</strong></small>
+                <span class="missatge-error" id="error-contrasenya"></span>
+            </div>
+
+            <!-- 6. Confirmació contrasenya -->
+            <div class="camp-grup">
+                <label for="confirmacio">Confirmació de la contrasenya *</label>
+                <div class="input-contrasenya">
+                    <input type="password" id="confirmacio" name="confirmacio" placeholder="Repeteix la contrasenya" required>
+                    <button type="button" class="btn-ull" id="toggle-pass2">Mostrar</button>
+                </div>
+                <small class="ajuda">Escriu exactament la mateixa contrasenya que al camp anterior.</small>
+                <span class="missatge-error" id="error-confirmacio"></span>
+            </div>
+
+            <!-- 7. Privacitat -->
+            <div class="camp-grup checkbox-grup">
+                <input type="checkbox" id="privacitat" name="privacitat" required>
+                <label for="privacitat">Accepto la política de privacitat de Nit Segura BCN *</label>
+                <span class="missatge-error" id="error-privacitat"></span>
+            </div>
+
+            <!-- 8. Botons -->
+            <div class="botons">
+                <button type="reset" id="btnEsborrar" class="btn-secundari">Esborrar</button>
+                <button type="submit" id="btnEnviar" class="btn-primari">Enviar</button>
+            </div>
+        </form>
+
+        <!-- Zona per mostrar el resum quan tot sigui vàlid -->
+        <section id="resumDades" class="resum ocult"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
