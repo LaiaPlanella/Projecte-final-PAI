@@ -1,109 +1,148 @@
-/* 1. Targeta de resultats destacats (Exercicis 1, 2 i 4) */
-.targeta-resultat {
-  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
-  border: 1px solid #bae6fd;
-  border-left: 6px solid #0284c7;
-  border-radius: 12px;
-  padding: 1.5rem 1.75rem;
-  margin-top: 1.25rem;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+/* Estil general net i modern */
+* {
+  box-sizing: border-box;
 }
 
-.targeta-resultat:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(2, 132, 199, 0.12);
-}
-
-.targeta-resultat h3 {
-  margin: 0 0 0.4rem 0;
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
   color: #0f172a;
-  font-size: 1.1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.targeta-resultat p:last-child {
-  margin-bottom: 0;
-  color: #475569;
   line-height: 1.5;
 }
 
-/* 2. Xifra o dada principal destacada */
-.dada-destacada {
-  font-size: 2.1rem;
-  font-weight: 800;
-  color: #0369a1;
-  margin: 0.4rem 0 0.75rem 0;
-  letter-spacing: -0.02em;
+.contenidor {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
 }
 
-/* 3. Llista dinàmica de districtes (Exercici 3) */
-#resultats > h3 {
+/* Capçalera i panells */
+.capcalera {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 2rem 0;
+  margin-bottom: 1.5rem;
+}
+
+.capcalera h1 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.85rem;
+}
+
+.panell {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Zona d'exercicis i resultats */
+.espai-treball {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.llista-exercicis {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.llista-exercicis a {
+  display: block;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  text-decoration: none;
   color: #0f172a;
-  font-size: 1.25rem;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid #e2e8f0;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-weight: 600;
+}
+
+.llista-exercicis a:hover {
+  background-color: #e0f2fe;
+  border-color: #0284c7;
+}
+
+/* Resultats (Exercicis 1, 2, 3 i 4) */
+.targeta-resultat {
+  background-color: #f8fafc;
+  border-left: 4px solid #0284c7;
+  border-radius: 8px;
+  padding: 1.1rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.targeta-resultat h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+}
+
+.dada-destacada {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #0284c7;
+  margin: 0.35rem 0;
 }
 
 .llista-districtes {
   list-style: none;
   padding: 0;
-  margin: 1rem 0 0 0;
+  margin: 0.75rem 0 0;
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
+  gap: 0.45rem;
 }
 
-/* 4. Cada fila de la llista de districtes amb efecte hover */
 .llista-districtes li {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.85rem 1.15rem;
-  background-color: #ffffff;
-  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  background-color: #f8fafc;
   border: 1px solid #e2e8f0;
-  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.03);
-  transition: all 0.2s ease;
-}
-
-.llista-districtes li:hover {
-  background-color: #f0f9ff;
-  border-color: #7dd3fc;
-  transform: translateX(4px);
-}
-
-.nom-districte {
-  font-weight: 600;
-  color: #1e293b;
+  border-radius: 6px;
 }
 
 .comptador-districte {
-  color: #ffffff;
-  background: linear-gradient(135deg, #0284c7, #0f172a);
-  padding: 0.3rem 0.85rem;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 0.15rem 0.65rem;
   border-radius: 999px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-size: 0.9rem;
 }
 
-/* 5. Estils del formulari i selector generats a l'Exercici 4 */
 form[name="formulari"] {
-  background-color: #f8fafc;
-  padding: 1.1rem 1.25rem;
-  border-radius: 10px;
-  border: 1px solid #e2e8f0;
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  gap: 0.45rem;
   margin-bottom: 1rem;
 }
 
-form[name="formulari"] label {
-  font-weight: 700;
-  color: #0f172a;
-  font-size: 0.95rem;
-} 
+form[name="formulari"] select {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.avis-error {
+  border-left: 4px solid #dc2626;
+  background-color: #fef2f2;
+  color: #991b1b;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .espai-treball {
+    grid-template-columns: 1fr;
+  }
+}
