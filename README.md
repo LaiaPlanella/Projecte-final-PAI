@@ -20,5 +20,5 @@ L'objectiu és fer una guia pràctica sobre el transport públic nocturn a Barce
 
 ### Què ens queda per fer
 - **Part 3:** Fer el wordpress
-- **Memòria** Preparar la memòria en PDF abans del 18 de desembre i la presentació presencial (17 o 18 de desembre).
+- **Memòria** Preparar la memòria en PDF abans del 18 de desembre.
 - **Preparació defensa:** Preparar la presentació presencial (18 de desembre).
