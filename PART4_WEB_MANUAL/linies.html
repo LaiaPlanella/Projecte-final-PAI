@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Línies i freqüències · Nit Segura BCN</title>
+  <link rel="icon" type="image/png" href="image/Captura de pantalla 2026-11-26 183435.png">
+  <link rel="stylesheet" href="css/estils.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="capcalera">
+    <div class="contenidor barra-nav">
+      <a href="index.html" class="marca">
+        <img src="image/Captura de pantalla 2026-11-26 183435.png" alt="Icona Nit Segura BCN" class="marca-img">
+        <span>Nit Segura <strong>BCN</strong></span>
+      </a>
+      <nav aria-label="Navegació principal">
+        <ul class="menu">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="linies.html" class="actiu">Línies i freqüències</a></li>
+          <li><a href="seguretat.html">Seguretat i FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenidor">
+    <section class="capcalera-seccio">
+      <h1>Línies i freqüències nocturnes</h1>
+      <p>
+        Filtra per zona per consultar les línies nocturnes i les freqüències. Comprova sempre els horaris
+        vigents abans de sortir.
+      </p>
+    </section>
+
+    <div class="controls-filtre" role="group" aria-label="Filtrar línies nocturnes">
+      <button type="button" class="filtre-btn actiu" data-zona="totes">Totes</button>
+      <button type="button" class="filtre-btn" data-zona="centre">Centre i Eixample</button>
+      <button type="button" class="filtre-btn" data-zona="metropolita">Àrea metropolitana</button>
+    </div>
+
+    <section id="llista-linies" class="graella-linies" aria-live="polite"></section>
+  </main>
+
+  <footer class="peu">
+    <div class="contenidor peu-contingut">
+      <p>Nit Segura BCN · Projecte PAI · UAB</p>
+      <p>Comprova sempre els horaris vigents abans d'iniciar el trajecte.</p>
+    </div>
+  </footer>
+</body>
+</html>

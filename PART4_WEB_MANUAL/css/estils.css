@@ -1,0 +1,349 @@
+:root {
+  --fons-base: #0b132b;
+  --fons-panell: #132043;
+  --fons-clar: #f4f7fb;
+  --blanc: #ffffff;
+  --text-principal: #0f172a;
+  --text-suau: #475569;
+  --accent-groc: #ffd100;
+  --accent-blau: #0284c7;
+  --vora: #dbe4f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fons-clar);
+  color: var(--text-principal);
+  line-height: 1.6;
+}
+
+.contenidor {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Capçalera i navegació */
+.capcalera {
+  background-color: var(--fons-base);
+  color: var(--blanc);
+  border-bottom: 3px solid var(--accent-groc);
+}
+
+.barra-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  flex-wrap: wrap;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--blanc);
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.marca strong {
+  color: var(--accent-groc);
+}
+
+.marca-img {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  border-radius: 8px;
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover,
+.menu a.actiu {
+  background-color: var(--accent-groc);
+  color: var(--fons-base);
+}
+
+/* Contingut principal */
+main {
+  padding: 2rem 0 3rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--fons-base), var(--fons-panell));
+  color: var(--blanc);
+  border-radius: 14px;
+  padding: 2.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.etiqueta {
+  display: inline-block;
+  background-color: rgba(255, 209, 0, 0.16);
+  color: var(--accent-groc);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.lead {
+  color: #cbd5e1;
+  max-width: 65ch;
+  margin: 0 0 1.5rem;
+}
+
+.accions-hero {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.boto {
+  display: inline-block;
+  padding: 0.7rem 1.15rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.boto-principal {
+  background-color: var(--accent-groc);
+  color: var(--fons-base);
+}
+
+.boto-secundari {
+  border: 1px solid #94a3b8;
+  color: var(--blanc);
+}
+
+.capcalera-seccio {
+  margin-bottom: 1.5rem;
+}
+
+.capcalera-seccio h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.85rem;
+}
+
+.capcalera-seccio p {
+  margin: 0;
+  color: var(--text-suau);
+}
+
+.graella-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.graella-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.targeta {
+  background-color: var(--blanc);
+  border: 1px solid var(--vora);
+  border-radius: 12px;
+  padding: 1.35rem;
+  box-shadow: 0 4px 12px rgba(11, 19, 43, 0.04);
+}
+
+.targeta h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.targeta p {
+  margin: 0;
+  color: var(--text-suau);
+}
+
+/* Filtre i llista de línies */
+.controls-filtre {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.filtre-btn {
+  border: 1px solid var(--vora);
+  background-color: var(--blanc);
+  color: var(--text-principal);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtre-btn.actiu {
+  background-color: var(--fons-base);
+  color: var(--accent-groc);
+  border-color: var(--fons-base);
+}
+
+.graella-linies {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.fitxa-linia {
+  background-color: var(--blanc);
+  border-left: 5px solid var(--accent-blau);
+  border-top: 1px solid var(--vora);
+  border-right: 1px solid var(--vora);
+  border-bottom: 1px solid var(--vora);
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+}
+
+.fitxa-linia-cap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.codi-linia {
+  font-weight: 800;
+  color: var(--fons-base);
+  background-color: var(--accent-groc);
+  padding: 0.15rem 0.55rem;
+  border-radius: 6px;
+}
+
+.franja-linia {
+  font-size: 0.85rem;
+  color: var(--text-suau);
+  font-weight: 600;
+}
+
+.nota-linia {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+  color: var(--text-suau);
+}
+
+/* Consells i FAQ */
+.llista-consells {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--text-suau);
+}
+
+.llista-consells li {
+  margin-bottom: 0.35rem;
+}
+
+.faq-seccio {
+  margin-top: 2rem;
+}
+
+.faq-seccio h2 {
+  margin: 0 0 1rem;
+}
+
+.faq-item {
+  background-color: var(--blanc);
+  border: 1px solid var(--vora);
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+}
+
+.faq-pregunta {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-principal);
+  cursor: pointer;
+}
+
+.faq-pregunta:hover {
+  background-color: #f8fafc;
+}
+
+.faq-resposta {
+  padding: 0 1.25rem 1rem;
+  color: var(--text-suau);
+}
+
+.faq-resposta p {
+  margin: 0;
+}
+
+/* Peu de pàgina */
+.peu {
+  background-color: var(--fons-base);
+  color: #cbd5e1;
+  padding: 1.25rem 0;
+  margin-top: 2rem;
+}
+
+.peu-contingut {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.peu p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 820px) {
+  .graella-3,
+  .graella-2,
+  .graella-linies {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+}
