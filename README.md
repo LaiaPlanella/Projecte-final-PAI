@@ -9,7 +9,7 @@ L'objectiu és fer una guia pràctica sobre el transport públic nocturn a Barce
 - Júlia Sicart Alomar (NIU: 1797475)
 
 ## Enllaços
-- **Web a WordPress.com (Part 3):** *(s'ha de fer la web)*
+- **Web a WordPress.com (Part 3):** (https://nitsegura5.wordpress.com/)
 
 ## Estat del projecte (Lliurament 2 · 4 de desembre)
 
