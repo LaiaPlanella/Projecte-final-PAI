@@ -32,7 +32,7 @@ function formatarIValidarNom() {
         return gestionarEstatCamp(inputNom, "error-nom", "El nom i cognoms són obligatoris.");
     }
 
-    // Separem per espais i posem la primera lletra en majúscula
+    
     let paraules = valor.split(" ");
     let resultat = [];
 
@@ -56,7 +56,7 @@ function validarEdat() {
     return gestionarEstatCamp(selectEdat, "error-edat", "");
 }
 
-// 3. Validar codi postal (exactament 5 dígits sense Regex)
+// 3. Validar codi postal 
 function validarCodiPostal() {
     let cp = inputCp.value.trim();
     if (cp.length !== 5) {
@@ -72,7 +72,7 @@ function validarCodiPostal() {
     return gestionarEstatCamp(inputCp, "error-cp", "");
 }
 
-// 4. Validar correu electrònic (una sola @ i com a mínim un punt després)
+// 4. Validar correu electrònic 
 function validarCorreu() {
     let correu = inputCorreu.value.trim();
     let parts = correu.split("@");
@@ -149,7 +149,7 @@ function validarPrivacitat() {
     return true;
 }
 
-// Funció per impedir avançar al següent camp si l'actual és invàlid
+// Funció per impedir avançar al següent camp si l'actual no és vàlid
 function assignarValidacioProgressiva(element, funcioValidacio) {
     // Validem en temps real mentre escriu si ja s'havia marcat com a invàlid
     element.addEventListener("input", function () {
@@ -158,11 +158,11 @@ function assignarValidacioProgressiva(element, funcioValidacio) {
         }
     });
 
-    // Quan intenta sortir del camp (blur), si no és vàlid el retornem al mateix camp
+    // Quan intenta sortir del camp, si no és vàlid el retornem al mateix camp
     element.addEventListener("blur", function () {
         let esValid = funcioValidacio();
         if (!esValid) {
-            // Petit retard per permetre que el navegador gestioni el focus correctament
+            // Petit retard per permetre que el navegador gestioni ho correctament
             setTimeout(() => element.focus(), 10);
         }
     });
