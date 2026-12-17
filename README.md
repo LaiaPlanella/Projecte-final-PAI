@@ -20,6 +20,3 @@ L'objectiu és fer una guia pràctica sobre el transport públic nocturn a Barce
 - **Part 3 (WordPress.com):** Web publicada a [https://nitsegura5.wordpress.com/]
 - **Part 4 (PART4_WEB_MANUAL):** Ja hem desenvolupat la web des de zero amb HTML, CSS i JavaScript, organitzada per carpetes. Inclou index.html, linies.html amb filtratge per zona de les 23 línies (N0 – N28), freqüències i franges del plànol Nitbus, i seguretat.html amb consells i preguntes freqüents desplegables.
 
-### Què ens queda per fer
-- **Memòria** Preparar la memòria en PDF abans del 18 de desembre.
-- **Preparació defensa:** Preparar la presentació presencial (18 de desembre).
